@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Frontend Developer",
+    "company": "Acme Inc",
+    "description": "Build and maintain web UI",
+    "requiredSkills": ["HTML","CSS","JavaScript","React"],
+    "salaryRange": "₹6L-12L"
+  },
+  {
+    "title": "Backend Developer",
+    "company": "Beta Labs",
+    "description": "API development and DB",
+    "requiredSkills": ["Node","Express","MongoDB","SQL"],
+    "salaryRange": "₹8L-14L"
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "company": "AI Innovators",
+    "description": "Work on ML models",
+    "requiredSkills": ["Python","Machine Learning","TensorFlow","PyTorch"],
+    "salaryRange": "₹10L-25L"
+  }
+]

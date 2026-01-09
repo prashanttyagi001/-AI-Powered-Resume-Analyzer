@@ -1,0 +1,93 @@
+/* stylelint-disable at-rule-no-unknown */
+@tailwind base;
+/* stylelint-disable-next-line at-rule-no-unknown */
+@tailwind components;
+@tailwind utilities;
+/* stylelint-disable at-rule-no-unknown */
+
+/* small custom */
+html, body, #root { height: 100%; }
+body { @apply bg-gradient-to-b from-slate-50 to-white text-slate-800; }
+body {
+  background: linear-gradient(to bottom right, #eef2ff, #ffffff, #e0e7ff);
+}
+body {
+  background: linear-gradient(to bottom right, #e0e7ff, #ffffff, #eef2ff);
+}
+
+.fade-in { animation: fadeIn .6s ease both; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(8px);} to { opacity:1; transform:none;} }
+
+.fade-in {
+  animation: fadeIn 0.6s ease both;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: none; }
+}
+
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100;
+}
+
+.fade-in {
+  animation: fadeIn 0.6s ease both;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+body.dark {
+  background: #0d1117;
+  color: #e6edf3;
+}
+
+.card {
+  background: #161b22 !important;
+  border: 1px solid #2d333b !important;
+  color: #e6edf3 !important;
+}
+
+.card-title {
+  color: #fff !important;
+}
+
+.text-muted {
+  color: #9ba3af !important;
+}
+
+button {
+  color: #fff;
+}
+
+img {
+  opacity: 0.95;
+}
+
+
+
+
+
+/* stylelint-disable at-rule-no-unknown */
+/**@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* stylelint-enable at-rule-no-unknown */
+/**
+body {
+  @apply bg-gray-50 text-gray-900 font-sans;
+}
+*/
